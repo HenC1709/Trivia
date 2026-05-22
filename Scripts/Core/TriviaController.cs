@@ -23,7 +23,7 @@ namespace Trivia.Core
         }
 
         // devolver la pregunta actual si el juego no termina
-        public Question GetCurrentQuestion()
+        public Question? GetCurrentQuestion()
         {
             if (IsGameOver) return null;
             return _questions[_currentQuestionIndex];
@@ -33,8 +33,8 @@ namespace Trivia.Core
         public bool AnswerCurrentQuestion(int selectedIndex)
         {
             if (IsGameOver) return false;
-            Question currentQuestion = GetCurrentQuestion();
-            bool correct = currentQuestion.IsCorrect(selectedIndex);
+            Question? currentQuestion = GetCurrentQuestion();
+            bool correct = currentQuestion!.IsCorrect(selectedIndex);
             if (correct)
             {
                 _score += 10; // sumamos 10 por correcta

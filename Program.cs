@@ -1,5 +1,7 @@
 ﻿using System;
 using System.Collections.Generic;
+using System.IO;
+using System.Text.Json;
 using Trivia.Core;
 
 namespace Trivia
@@ -8,42 +10,38 @@ namespace Trivia
     {
       static void Main(string[] args)
         {
-         // 1. creacion de la lista de prueba de preguntas
-         List<Question> bankQuestion = new List<Question>()
-         {
-           new Question(
-            "¿Cuál es el pilar de POO que oculta los detalles internos de una clase?",
-            new string[] { "Herencia", "Abstracción", "Encapsulamiento", "Polimorfismo" },
-            2
-             // La respuesta correcta es "Encapsulamiento" (Índice 2)
-           ),
-           new Question("En C#, ¿qué palabra clave se usa para heredar de una clase base?",
-           new string[] { "extends", "implements", "Two dots (:)", "base" },
-           2
-            // La respuesta correcta es los dos puntos (Índice 2)
-           ),
-           new Question("¿Qué tipo de dato devuelve el método IsCorrect() de nuestra clase Question?",
-           new string[] { "int", "string", "void", "bool" },
-           3 // es bool (indice 3)
-           )  
-         };
+            string jsonPath = Path.Combine(AppContext.BaseDirectory, "..", "..", "..", "Data", "questions.json");
+            List<Question> bankQuestion;
+            try
+            {
+                string jsonString = File.ReadAllText(jsonPath);
+                // Convertimos el texto JSON en una lista real de objetos Question de C#
+                bankQuestion = JsonSerializer.Deserialize<List<Question>>(jsonString) ?? new List<Question>();
+            }
+            catch (Exception ex)
+            {
+                Console.ForegroundColor = ConsoleColor.Red;
+                Console.WriteLine($"Error al cargar el JSON: {ex.Message}");
+                Console.ResetColor();
+                return;
+            }
 
-         // 2. inicializamos el motor del juego 
+         // inicializamos el motor del juego 
          TriviaController trivia = new TriviaController(bankQuestion);
          Console.ForegroundColor = ConsoleColor.DarkBlue;
          Console.WriteLine("=== ¡BIENVENIDO A LA TRIVIA POO DE PRUEBA! ===\n");
          Console.ResetColor();
 
-         // 3. bucle del juegp
+         // bucle del juegp
          while (!trivia.IsGameOver)
             {
-                Question currentQuestion = trivia.GetCurrentQuestion();
+                Question? currentQuestion = trivia.GetCurrentQuestion();
 
                 // mostramos la pregunta actual y progreso
                 Console.ForegroundColor = ConsoleColor.Yellow;
                 Console.WriteLine($"Pregunta {trivia.CurrentQuestionIndex + 1} de {trivia.TotalQuestions}");
                 Console.ResetColor();
-                Console.WriteLine(currentQuestion.QuestionText);
+                Console.WriteLine(currentQuestion!.QuestionText);
                 Console.WriteLine("--------------------------------------------------");
                 // Pintamos las opciones enumeradas (1 a 4 para el usuario)
                 for (int i= 0; i < currentQuestion.Options.Length; i++)
@@ -81,7 +79,7 @@ namespace Trivia
                 Console.ReadKey();
                 Console.Clear();
             }
-            // 4. Pantalla de fin de juego
+            // Pantalla de fin de juego
             Console.ForegroundColor = ConsoleColor.Magenta;
             Console.WriteLine("==========================================");
             Console.WriteLine("               GAME OVER                  ");

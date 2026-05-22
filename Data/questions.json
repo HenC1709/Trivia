@@ -1,0 +1,17 @@
+[
+  {
+    "QuestionText": "¿Cuál es el pilar de POO que oculta los detalles internos de una clase?",
+    "Options": ["Herencia", "Abstracción", "Encapsulamiento", "Polimorfismo"],
+    "CorrectOptionIndex": 2
+  },
+  {
+    "QuestionText": "En C#, ¿qué palabra clave se usa para heredar de una clase base?",
+    "Options": ["extends", "implements", "Two dots (:)", "base"],
+    "CorrectOptionIndex": 2
+  },
+  {
+    "QuestionText": "¿Qué tipo de dato devuelve el método IsCorrect() de nuestra clase Question?",
+    "Options": ["int", "string", "void", "bool"],
+    "CorrectOptionIndex": 3
+  }
+]
