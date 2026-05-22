@@ -1,24 +1,32 @@
-# Trivia POO - Motor Lógico en C#
+# Trivia POO - Motor Lógico y Sistema de Persistencia Dual en C#
 
-Este es el núcleo lógico (Core) para un juego de trivia desarrollado en C# puro. Está diseñado bajo una arquitectura desacoplada, separando completamente las reglas del juego y los modelos de datos de la interfaz visual, preparando el terreno para su posterior implementación en **Unity**.
+Este es el núcleo lógico (Core) para un juego de trivia desarrollado en C# puro. Está diseñado bajo una arquitectura desacoplada, separando completamente las reglas del juego de los datos del juego. Implementa un sistema de persistencia dual basado en archivos JSON para recursos del juego y guardados del usuario.
 
 ## 🧠 Estructura y Pilares de POO Aplicados
 
-El proyecto implementa de manera estricta los fundamentos de la Programación Orientada a Objetos:
-
-*   **Encapsulamiento:** Las variables críticas de las preguntas (`_correctOptionIndex`, `_options`) se mantienen privadas dentro de `Question.cs`, exponiendo únicamente propiedades de solo lectura (`get`) para proteger la integridad de los datos.
-*   **Abstracción:** El controlador `TriviaController.cs` expone métodos simples para responder y avanzar en el juego, ocultando la complejidad matemática del manejo de índices y puntajes.
-*   **Arquitectura Limpia:** La lógica del juego no depende de ninguna librería externa ni del motor de renderizado, facilitando su portabilidad y testeo.
+*   **Encapsulamiento:** Propiedades protegidas con tipado seguro contra nulos (`null!`) para garantizar que el deserializador de .NET inicialice los objetos correctamente sin comprometer la integridad del programa.
+*   **Responsabilidad Única (SRP):** Se separó la gestión del juego de la gestión de archivos. `TriviaController.cs` maneja el flujo de la partida, mientras que `SaveSystem.cs` se encarga exclusivamente de la persistencia en disco.
+*   **Persistencia Dual:** 
+    *   *Lectura Estática:* `questions.json` actúa como base de datos local para el contenido del juego.
+    *   *Escritura Dinámica:* `user_profile.json` guarda el progreso, récords y estadísticas del jugador en tiempo real.
 
 ## 📂 Estructura del Proyecto
 
 ```text
 TriviaCore/
 │
+├── 📂 Data/
+│   └── questions.json         # Banco de preguntas (Solo Lectura)
+│
+├── 📂 Saves/
+│   └── user_profile.json      # Perfil y récords del jugador (Lectura/Escritura)
+│
 ├── 📂 Scripts/
 │   └── 📂 Core/
-│       ├── Question.cs            # Modelo de la estructura de la pregunta
-│       └── TriviaController.cs    # Motor del flujo del juego y puntajes
+│       ├── Question.cs        # Modelo de datos de la pregunta
+│       ├── TriviaController.cs# Motor del flujo de partida
+│       ├── UserProfile.cs     # Entidad del jugador y estadísticas
+│       └── SaveSystem.cs      # Administrador de archivos de guardado
 │
-├── Program.cs                     # Interfaz de prueba en consola (CLI)
-└── README.md                      # Documentación del proyecto
+├── Program.cs                 # Orquestador del juego e interfaz de consola
+└── README.md                  # Documentación del proyecto
