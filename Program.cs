@@ -10,28 +10,51 @@ namespace Trivia
     {
       static void Main(string[] args)
         {
-            string jsonPath = Path.Combine(AppContext.BaseDirectory, "..", "..", "..", "Data", "questions.json");
+            string dataDir = Path.Combine(AppContext.BaseDirectory, "..", "..", "..", "Data");
+            string savesDir = Path.Combine(AppContext.BaseDirectory, "..", "..", "..", "Saves");
+         
+            string jsonQuestionsPath = Path.Combine(dataDir, "questions.json");
+            string jsonUserPath = Path.Combine(savesDir, "user_profile.json");
+
+            if (!Directory.Exists(savesDir)) Directory.CreateDirectory(savesDir);
+
+            UserProfile? player = SaveSystem.LoadUser(jsonUserPath);
+
+            Console.ForegroundColor = ConsoleColor.Cyan;
+            if (player == null)
+            {
+                Console.WriteLine("=== BIENVENIDO POR PRIMERA VEZ A TRIVIA POO ===");
+                Console.Write("Por favor, introduce tu nombre de jugador: ");
+                Console.ResetColor();
+                string name = Console.ReadLine() ?? "Jugador Anonimo";
+                player = new UserProfile(name);
+                SaveSystem.SaveUser(jsonUserPath, player);
+            }
+            else
+            {
+                Console.WriteLine($"=== ¡BIENVENIDO DE VUELTA, {player.Name.ToUpper()}! ===");
+                Console.ForegroundColor = ConsoleColor.DarkYellow;
+                Console.WriteLine($"🏆 Tu Récord Actual: {player.HighScore} pts | 🎮 Partidas jugadas: {player.TotalGamesPlayed}\n");
+            }
+            Console.ResetColor();
             List<Question> bankQuestion;
             try
             {
-                string jsonString = File.ReadAllText(jsonPath);
+                string jsonString = File.ReadAllText(jsonQuestionsPath);
                 // Convertimos el texto JSON en una lista real de objetos Question de C#
                 bankQuestion = JsonSerializer.Deserialize<List<Question>>(jsonString) ?? new List<Question>();
             }
             catch (Exception ex)
             {
-                Console.ForegroundColor = ConsoleColor.Red;
-                Console.WriteLine($"Error al cargar el JSON: {ex.Message}");
+               Console.ForegroundColor = ConsoleColor.Red;
+                Console.WriteLine($"Error crítico al cargar el banco de preguntas: {ex.Message}");
                 Console.ResetColor();
                 return;
             }
 
          // inicializamos el motor del juego 
          TriviaController trivia = new TriviaController(bankQuestion);
-         Console.ForegroundColor = ConsoleColor.DarkBlue;
-         Console.WriteLine("=== ¡BIENVENIDO A LA TRIVIA POO DE PRUEBA! ===\n");
-         Console.ResetColor();
-
+        
          // bucle del juegp
          while (!trivia.IsGameOver)
             {
@@ -87,6 +110,18 @@ namespace Trivia
             Console.ResetColor();
             Console.WriteLine($"Tu puntaje final fue: {trivia.Score} puntos.");
             Console.WriteLine("¡Gracias por probar el motor lógico!");
+
+            // actualizamos los datos del player
+            bool brokeRecord = player.UpdateHighScore(trivia.Score);
+            if (brokeRecord)
+            {
+                Console.ForegroundColor = ConsoleColor.Green;
+                Console.WriteLine($"🎉 ¡BRUTAL! Estableciste un nuevo récord personal: {player.HighScore} puntos!");
+                Console.ResetColor();
+            }
+
+            SaveSystem.SaveUser(jsonUserPath, player);
+            Console.WriteLine("\nDatos de juego guardados con éxito. ¡Gracias por jugar!");
         }
     }
 }

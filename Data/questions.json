@@ -13,5 +13,15 @@
     "QuestionText": "¿Qué tipo de dato devuelve el método IsCorrect() de nuestra clase Question?",
     "Options": ["int", "string", "void", "bool"],
     "CorrectOptionIndex": 3
+  },
+  {
+    "QuestionText": "¿Qué modificador de acceso permite que un miembro sea visible solo en su clase y en las heredadas?",
+    "Options": ["public", "private", "protected", "internal"],
+    "CorrectOptionIndex": 2
+  },
+  {
+    "QuestionText": "¿Qué tipo de excepción se lanza cuando intentas acceder a un objeto que es 'null'?",
+    "Options": ["IndexOutOfRangeException", "NullReferenceException", "ArgumentException", "StackOverflowException"],
+    "CorrectOptionIndex": 1
   }
 ]
