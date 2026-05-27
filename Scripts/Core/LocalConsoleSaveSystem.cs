@@ -1,14 +1,16 @@
 using System;
 using System.IO;
-using System.Security.Cryptography.X509Certificates;
 using System.Text.Json;
+using Trivia.Scripts.Core;
+using Trivia.interfaces;
 
-namespace Trivia.Core
+namespace Trivia.Scripts.Core
 {
-    public static class SaveSystem
+    public class LocalConsoleSaveSystem : ISaveSystem
     {
-        private static JsonSerializerOptions _options = new JsonSerializerOptions { WriteIndented = true };
-        public static void SaveUser(string path, UserProfile profile)
+        private JsonSerializerOptions _options = new JsonSerializerOptions { WriteIndented = true };
+
+        public void SaveUser(string path, UserProfile profile)
         {
             try
             {
@@ -17,10 +19,10 @@ namespace Trivia.Core
             }
             catch (Exception ex)
             {
-                Console.WriteLine($"Error al guardar el perfil: {ex.Message}");
+                Console.WriteLine($"Error al guardar localmente: {ex.Message}");
             }
         }
-        public static UserProfile? LoadUser(string path)
+        public UserProfile? LoadUser(string path)
         {
             try
             {
@@ -30,7 +32,7 @@ namespace Trivia.Core
             }
             catch (Exception ex)
             {
-                Console.WriteLine($"Error al cargar el perfil: {ex.Message}");
+                Console.WriteLine($"Error al cargar localmente: {ex.Message}");
                 return null;
             }
         }

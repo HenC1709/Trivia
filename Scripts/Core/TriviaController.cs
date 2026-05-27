@@ -1,7 +1,7 @@
 using System;
 using System.Collections.Generic;
 
-namespace Trivia.Core
+namespace Trivia.Scripts.Core
 {
     public class TriviaController
     {

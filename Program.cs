@@ -2,7 +2,9 @@
 using System.Collections.Generic;
 using System.IO;
 using System.Text.Json;
-using Trivia.Core;
+using Trivia.Scripts.Core;
+using Trivia.interfaces;
+
 
 namespace Trivia
 {
@@ -17,8 +19,9 @@ namespace Trivia
             string jsonUserPath = Path.Combine(savesDir, "user_profile.json");
 
             if (!Directory.Exists(savesDir)) Directory.CreateDirectory(savesDir);
-
-            UserProfile? player = SaveSystem.LoadUser(jsonUserPath);
+            ISaveSystem SaveManager = new LocalConsoleSaveSystem();   
+              
+            UserProfile? player = SaveManager.LoadUser(jsonUserPath);
 
             Console.ForegroundColor = ConsoleColor.Cyan;
             if (player == null)
@@ -28,7 +31,7 @@ namespace Trivia
                 Console.ResetColor();
                 string name = Console.ReadLine() ?? "Jugador Anonimo";
                 player = new UserProfile(name);
-                SaveSystem.SaveUser(jsonUserPath, player);
+                SaveManager.SaveUser(jsonUserPath, player);
             }
             else
             {
@@ -120,7 +123,7 @@ namespace Trivia
                 Console.ResetColor();
             }
 
-            SaveSystem.SaveUser(jsonUserPath, player);
+            SaveManager.SaveUser(jsonUserPath, player);
             Console.WriteLine("\nDatos de juego guardados con éxito. ¡Gracias por jugar!");
         }
     }

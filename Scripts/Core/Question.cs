@@ -1,6 +1,6 @@
 using System;
 
-namespace Trivia.Core
+namespace Trivia.Scripts.Core
 {
     public class Question
     {
