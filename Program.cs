@@ -4,6 +4,7 @@ using System.IO;
 using System.Text.Json;
 using Trivia.Scripts.Core;
 using Trivia.interfaces;
+using Trivia.Core;
 
 
 namespace Trivia
@@ -12,13 +13,22 @@ namespace Trivia
     {
       static void Main(string[] args)
         {
-            string dataDir = Path.Combine(AppContext.BaseDirectory, "..", "..", "..", "Data");
-            string savesDir = Path.Combine(AppContext.BaseDirectory, "..", "..", "..", "Saves");
-         
-            string jsonQuestionsPath = Path.Combine(dataDir, "questions.json");
-            string jsonUserPath = Path.Combine(savesDir, "user_profile.json");
+           string rootPath = AppContext.BaseDirectory;
+            string jsonQuestionsPath = Path.Combine(rootPath, "Data", "questions.json");
+            string jsonUserPath = Path.Combine(rootPath, "Saves", "user_profile.json");
 
-            if (!Directory.Exists(savesDir)) Directory.CreateDirectory(savesDir);
+                 List<Question>? questions = JsonFileReader.ReadQuestions(jsonQuestionsPath);
+                 string? error = null;
+                 if (questions == null || !DataValidator.ValidateQuestions(questions, out error))
+                {
+                    Console.ForegroundColor = ConsoleColor.Red;
+                  Console.WriteLine($"[ERROR]: {error ?? "No se pudo cargar el archivo de preguntas."}");
+                 Console.ResetColor();
+                 return;
+                }
+
+             string SavesPath = Path.Combine(rootPath, "Saves");
+            if (!Directory.Exists(SavesPath)) Directory.CreateDirectory(SavesPath);
             ISaveSystem SaveManager = new LocalConsoleSaveSystem();   
               
             UserProfile? player = SaveManager.LoadUser(jsonUserPath);
@@ -40,28 +50,21 @@ namespace Trivia
                 Console.WriteLine($"🏆 Tu Récord Actual: {player.HighScore} pts | 🎮 Partidas jugadas: {player.TotalGamesPlayed}\n");
             }
             Console.ResetColor();
-            List<Question> bankQuestion;
-            try
-            {
-                string jsonString = File.ReadAllText(jsonQuestionsPath);
-                // Convertimos el texto JSON en una lista real de objetos Question de C#
-                bankQuestion = JsonSerializer.Deserialize<List<Question>>(jsonString) ?? new List<Question>();
-            }
-            catch (Exception ex)
-            {
-               Console.ForegroundColor = ConsoleColor.Red;
-                Console.WriteLine($"Error crítico al cargar el banco de preguntas: {ex.Message}");
-                Console.ResetColor();
-                return;
-            }
-
+           
          // inicializamos el motor del juego 
-         TriviaController trivia = new TriviaController(bankQuestion);
+         TriviaController trivia = new TriviaController(questions);
         
          // bucle del juegp
          while (!trivia.IsGameOver)
             {
                 Question? currentQuestion = trivia.GetCurrentQuestion();
+                if (currentQuestion == null) break;
+                Console.Clear();
+                string corazones = string.Concat(Enumerable.Repeat("❤️ ", trivia.Lives));
+                Console.ForegroundColor = ConsoleColor.DarkCyan;
+                Console.WriteLine($"\nJugador: {player.Name} | Puntaje: {trivia.Score} | Vidas: {corazones}");
+                Console.WriteLine("--------------------------------------------------");
+                Console.ResetColor();
 
                 // mostramos la pregunta actual y progreso
                 Console.ForegroundColor = ConsoleColor.Yellow;

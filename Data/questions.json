@@ -23,5 +23,105 @@
     "QuestionText": "¿Qué tipo de excepción se lanza cuando intentas acceder a un objeto que es 'null'?",
     "Options": ["IndexOutOfRangeException", "NullReferenceException", "ArgumentException", "StackOverflowException"],
     "CorrectOptionIndex": 1
+  },
+   {
+    "QuestionText": "¿Cuál es el planeta más grande del sistema solar?",
+    "Options": ["Marte", "Júpiter", "Saturno", "Venus"],
+    "CorrectOptionIndex": 1
+  },
+  {
+    "QuestionText": "¿Qué lenguaje se usa principalmente junto a Unity?",
+    "Options": ["Python", "Java", "C#", "Rust"],
+    "CorrectOptionIndex": 2
+  },
+  {
+    "QuestionText": "¿Quién pintó la Mona Lisa?",
+    "Options": ["Van Gogh", "Pablo Picasso", "Leonardo da Vinci", "Miguel Ángel"],
+    "CorrectOptionIndex": 2
+  },
+  {
+    "QuestionText": "¿Cuál es el océano más grande del planeta?",
+    "Options": ["Atlántico", "Índico", "Pacífico", "Ártico"],
+    "CorrectOptionIndex": 2
+  },
+  {
+    "QuestionText": "¿Qué método de C# convierte texto JSON en objetos?",
+    "Options": ["JsonSerializer.Deserialize", "Console.ReadLine", "ParseJson", "Convert.Json"],
+    "CorrectOptionIndex": 0
+  },
+  {
+    "QuestionText": "¿Cuál es la capital de Japón?",
+    "Options": ["Seúl", "Tokio", "Pekín", "Bangkok"],
+    "CorrectOptionIndex": 1
+  },
+  {
+    "QuestionText": "¿Qué componente de una computadora realiza los cálculos principales?",
+    "Options": ["GPU", "RAM", "CPU", "SSD"],
+    "CorrectOptionIndex": 2
+  },
+  {
+    "QuestionText": "¿Qué símbolo se usa en C# para acceder a propiedades o métodos de un objeto?",
+    "Options": ["#", ".", "::", "&"],
+    "CorrectOptionIndex": 1
+  },
+  {
+    "QuestionText": "¿Cuál es el metal cuyo símbolo químico es Au?",
+    "Options": ["Plata", "Hierro", "Oro", "Cobre"],
+    "CorrectOptionIndex": 2
+  },
+  {
+    "QuestionText": "¿Qué estructura se usa para repetir código mientras una condición sea verdadera?",
+    "Options": ["if", "switch", "while", "break"],
+    "CorrectOptionIndex": 2
+  },
+  {
+    "QuestionText": "¿Cuál es el continente más grande?",
+    "Options": ["Europa", "América", "África", "Asia"],
+    "CorrectOptionIndex": 3
+  },
+  {
+    "QuestionText": "¿Qué palabra clave en C# se usa para crear una clase?",
+    "Options": ["struct", "class", "new", "namespace"],
+    "CorrectOptionIndex": 1
+  },
+  {
+    "QuestionText": "¿Cuál es el resultado de 9 x 8?",
+    "Options": ["72", "81", "64", "69"],
+    "CorrectOptionIndex": 0
+  },
+  {
+    "QuestionText": "¿Qué gas necesitan principalmente las plantas para la fotosíntesis?",
+    "Options": ["Oxígeno", "Nitrógeno", "Dióxido de carbono", "Helio"],
+    "CorrectOptionIndex": 2
+  },
+  {
+    "QuestionText": "¿Qué colección de C# permite almacenar múltiples elementos dinámicamente?",
+    "Options": ["List<T>", "bool", "Console", "namespace"],
+    "CorrectOptionIndex": 0
+  },
+  {
+    "QuestionText": "¿Quién escribió 'Don Quijote de la Mancha'?",
+    "Options": ["Gabriel García Márquez", "Miguel de Cervantes", "Julio Verne", "Mario Vargas Llosa"],
+    "CorrectOptionIndex": 1
+  },
+  {
+    "QuestionText": "¿Cuál es el lenguaje que entienden directamente los procesadores?",
+    "Options": ["Python", "C#", "Lenguaje máquina", "HTML"],
+    "CorrectOptionIndex": 2
+  },
+  {
+    "QuestionText": "¿Qué función tiene principalmente la memoria RAM?",
+    "Options": ["Guardar archivos permanentemente", "Procesar gráficos", "Almacenar datos temporales", "Conectarse a internet"],
+    "CorrectOptionIndex": 2
+  },
+  {
+    "QuestionText": "¿Qué palabra clave evita que una variable cambie su valor en C#?",
+    "Options": ["readonly", "const", "static", "sealed"],
+    "CorrectOptionIndex": 1
+  },
+  {
+    "QuestionText": "¿Cuál es el país conocido por tener la Torre Eiffel?",
+    "Options": ["Italia", "España", "Francia", "Alemania"],
+    "CorrectOptionIndex": 2
   }
 ]
