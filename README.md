@@ -30,3 +30,14 @@ TriviaCore/
 │
 ├── Program.cs                 # Orquestador del juego e interfaz de consola
 └── README.md                  # Documentación del proyecto
+
+```
+💻 Instalación y Ejecución
+Clona el repositorio.
+
+Asegúrate de tener instalado el SDK de .NET.
+
+Ejecuta el comando:
+
+Bash
+dotnet run
