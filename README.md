@@ -38,6 +38,6 @@ Clona el repositorio.
 Asegúrate de tener instalado el SDK de .NET.
 
 Ejecuta el comando:
-
+```text
 Bash
 dotnet run
