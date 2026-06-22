@@ -15,7 +15,7 @@
 # Archivos de proyectos de Visual Studio / Rider
 *.csproj
 *.unityproj
-*.sln
+*.slnx
 *.suo
 *.tmp
 *.user
