@@ -1,0 +1,40 @@
+# ==========================================
+# REGLAS CRÍTICAS (IGNORAR BASURA DE UNITY)
+# ==========================================
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+.utmp/
+.vs/
+.gradle/
+
+# Archivos de proyectos de Visual Studio / Rider
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+
+# ==========================================
+# ARCHIVOS QUE SÍ SE DEBEN GUARDAR (FUERZA)
+# ==========================================
+!*.assets
+!*.unity
+!*.meta
+!*.png
+!*.jpg
+!*.jpeg
+!*.tga
+!*.sprite
+!*.sprites
+!*.wav
+!*.mp3
+!*.ogg
