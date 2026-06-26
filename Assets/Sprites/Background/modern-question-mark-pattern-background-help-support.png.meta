@@ -1,0 +1,3354 @@
+fileFormatVersion: 2
+guid: 032f443a67cbece45bc7d7e16d726038
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8840939067158917860
+    second: modern-question-mark-pattern-background-help-support_0
+  - first:
+      213: -5078384784558546827
+    second: modern-question-mark-pattern-background-help-support_1
+  - first:
+      213: -8061257373153406490
+    second: modern-question-mark-pattern-background-help-support_2
+  - first:
+      213: -4132587946621008369
+    second: modern-question-mark-pattern-background-help-support_3
+  - first:
+      213: 6284789368585283750
+    second: modern-question-mark-pattern-background-help-support_4
+  - first:
+      213: -7472726949115321428
+    second: modern-question-mark-pattern-background-help-support_5
+  - first:
+      213: 5026581592801598667
+    second: modern-question-mark-pattern-background-help-support_6
+  - first:
+      213: -7761961005064074674
+    second: modern-question-mark-pattern-background-help-support_7
+  - first:
+      213: -2817169720610343897
+    second: modern-question-mark-pattern-background-help-support_8
+  - first:
+      213: 4917803798031223907
+    second: modern-question-mark-pattern-background-help-support_9
+  - first:
+      213: -6623146819403731522
+    second: modern-question-mark-pattern-background-help-support_10
+  - first:
+      213: -7172591565714274535
+    second: modern-question-mark-pattern-background-help-support_11
+  - first:
+      213: -7704615066509127881
+    second: modern-question-mark-pattern-background-help-support_12
+  - first:
+      213: 2906598542846900914
+    second: modern-question-mark-pattern-background-help-support_13
+  - first:
+      213: 4202935958143904343
+    second: modern-question-mark-pattern-background-help-support_14
+  - first:
+      213: 4363517324009343340
+    second: modern-question-mark-pattern-background-help-support_15
+  - first:
+      213: 2771350124101205286
+    second: modern-question-mark-pattern-background-help-support_16
+  - first:
+      213: -2440960803958643129
+    second: modern-question-mark-pattern-background-help-support_17
+  - first:
+      213: -3561709488386919124
+    second: modern-question-mark-pattern-background-help-support_18
+  - first:
+      213: 7254981555621126275
+    second: modern-question-mark-pattern-background-help-support_19
+  - first:
+      213: 2892923265689428036
+    second: modern-question-mark-pattern-background-help-support_20
+  - first:
+      213: 3317322440738421312
+    second: modern-question-mark-pattern-background-help-support_21
+  - first:
+      213: -8129715962422912764
+    second: modern-question-mark-pattern-background-help-support_22
+  - first:
+      213: 1867031433414306379
+    second: modern-question-mark-pattern-background-help-support_23
+  - first:
+      213: -3865927210198239736
+    second: modern-question-mark-pattern-background-help-support_24
+  - first:
+      213: -1188911182616636978
+    second: modern-question-mark-pattern-background-help-support_25
+  - first:
+      213: 3138209343434030258
+    second: modern-question-mark-pattern-background-help-support_26
+  - first:
+      213: 2872496607086775570
+    second: modern-question-mark-pattern-background-help-support_27
+  - first:
+      213: -496663606124416061
+    second: modern-question-mark-pattern-background-help-support_28
+  - first:
+      213: 5815452381365601206
+    second: modern-question-mark-pattern-background-help-support_29
+  - first:
+      213: -4823756331428190136
+    second: modern-question-mark-pattern-background-help-support_30
+  - first:
+      213: 8274281780825999830
+    second: modern-question-mark-pattern-background-help-support_31
+  - first:
+      213: -3363371123350744629
+    second: modern-question-mark-pattern-background-help-support_32
+  - first:
+      213: 737493056790208753
+    second: modern-question-mark-pattern-background-help-support_33
+  - first:
+      213: -3856120943655144141
+    second: modern-question-mark-pattern-background-help-support_34
+  - first:
+      213: -5472436857846310945
+    second: modern-question-mark-pattern-background-help-support_35
+  - first:
+      213: 9109969519201319517
+    second: modern-question-mark-pattern-background-help-support_36
+  - first:
+      213: 1960772010311583813
+    second: modern-question-mark-pattern-background-help-support_37
+  - first:
+      213: -5116333144181565515
+    second: modern-question-mark-pattern-background-help-support_38
+  - first:
+      213: -6403928439778040438
+    second: modern-question-mark-pattern-background-help-support_39
+  - first:
+      213: 1024195778354233619
+    second: modern-question-mark-pattern-background-help-support_40
+  - first:
+      213: -1216148055214328272
+    second: modern-question-mark-pattern-background-help-support_41
+  - first:
+      213: 4893002987390405517
+    second: modern-question-mark-pattern-background-help-support_42
+  - first:
+      213: 6041962150524893390
+    second: modern-question-mark-pattern-background-help-support_43
+  - first:
+      213: 4278974358284001427
+    second: modern-question-mark-pattern-background-help-support_44
+  - first:
+      213: 529319499851538180
+    second: modern-question-mark-pattern-background-help-support_45
+  - first:
+      213: -3050001623932866539
+    second: modern-question-mark-pattern-background-help-support_46
+  - first:
+      213: 8941441558287363156
+    second: modern-question-mark-pattern-background-help-support_47
+  - first:
+      213: 538865078837528250
+    second: modern-question-mark-pattern-background-help-support_48
+  - first:
+      213: 3735548065501651333
+    second: modern-question-mark-pattern-background-help-support_49
+  - first:
+      213: 5404440435390948549
+    second: modern-question-mark-pattern-background-help-support_50
+  - first:
+      213: -2035497082200492551
+    second: modern-question-mark-pattern-background-help-support_51
+  - first:
+      213: 3127458178530727465
+    second: modern-question-mark-pattern-background-help-support_52
+  - first:
+      213: -5842429855285973323
+    second: modern-question-mark-pattern-background-help-support_53
+  - first:
+      213: 6002675969750243434
+    second: modern-question-mark-pattern-background-help-support_54
+  - first:
+      213: -9137409118072440797
+    second: modern-question-mark-pattern-background-help-support_55
+  - first:
+      213: 1327414031824139783
+    second: modern-question-mark-pattern-background-help-support_56
+  - first:
+      213: 4828893212072067018
+    second: modern-question-mark-pattern-background-help-support_57
+  - first:
+      213: 695646095984962557
+    second: modern-question-mark-pattern-background-help-support_58
+  - first:
+      213: -65461144908656391
+    second: modern-question-mark-pattern-background-help-support_59
+  - first:
+      213: -7359934251562045911
+    second: modern-question-mark-pattern-background-help-support_60
+  - first:
+      213: 7424671520236575763
+    second: modern-question-mark-pattern-background-help-support_61
+  - first:
+      213: -5041154574911532406
+    second: modern-question-mark-pattern-background-help-support_62
+  - first:
+      213: 862670787365400783
+    second: modern-question-mark-pattern-background-help-support_63
+  - first:
+      213: 1428735684476819597
+    second: modern-question-mark-pattern-background-help-support_64
+  - first:
+      213: -2853490665560276235
+    second: modern-question-mark-pattern-background-help-support_65
+  - first:
+      213: 1136605778140453629
+    second: modern-question-mark-pattern-background-help-support_66
+  - first:
+      213: 8429715519119471609
+    second: modern-question-mark-pattern-background-help-support_67
+  - first:
+      213: 927902784639456533
+    second: modern-question-mark-pattern-background-help-support_68
+  - first:
+      213: 6214843864982060554
+    second: modern-question-mark-pattern-background-help-support_69
+  - first:
+      213: 6761905948011668656
+    second: modern-question-mark-pattern-background-help-support_70
+  - first:
+      213: 3475622256464261077
+    second: modern-question-mark-pattern-background-help-support_71
+  - first:
+      213: -8460613713845509012
+    second: modern-question-mark-pattern-background-help-support_72
+  - first:
+      213: 7698029243517800828
+    second: modern-question-mark-pattern-background-help-support_73
+  - first:
+      213: 1762459950000044290
+    second: modern-question-mark-pattern-background-help-support_74
+  - first:
+      213: -659337809363627617
+    second: modern-question-mark-pattern-background-help-support_75
+  - first:
+      213: -2319059708710567712
+    second: modern-question-mark-pattern-background-help-support_76
+  - first:
+      213: -3825343413997792179
+    second: modern-question-mark-pattern-background-help-support_77
+  - first:
+      213: -4925609512290182967
+    second: modern-question-mark-pattern-background-help-support_78
+  - first:
+      213: -5466032170246838056
+    second: modern-question-mark-pattern-background-help-support_79
+  - first:
+      213: -6265808235444444539
+    second: modern-question-mark-pattern-background-help-support_80
+  - first:
+      213: -3831646922327023550
+    second: modern-question-mark-pattern-background-help-support_81
+  - first:
+      213: -6353380362429986364
+    second: modern-question-mark-pattern-background-help-support_82
+  - first:
+      213: -8336493679056902958
+    second: modern-question-mark-pattern-background-help-support_83
+  - first:
+      213: -3488354248643128510
+    second: modern-question-mark-pattern-background-help-support_84
+  - first:
+      213: -7644692449576719527
+    second: modern-question-mark-pattern-background-help-support_85
+  - first:
+      213: -3395566908380002757
+    second: modern-question-mark-pattern-background-help-support_86
+  - first:
+      213: -3118691451575095373
+    second: modern-question-mark-pattern-background-help-support_87
+  - first:
+      213: -157066368106020461
+    second: modern-question-mark-pattern-background-help-support_88
+  - first:
+      213: -1616462220579491222
+    second: modern-question-mark-pattern-background-help-support_89
+  - first:
+      213: 8401718405741340710
+    second: modern-question-mark-pattern-background-help-support_90
+  - first:
+      213: 1824662199662019743
+    second: modern-question-mark-pattern-background-help-support_91
+  - first:
+      213: 4262245705417693090
+    second: modern-question-mark-pattern-background-help-support_92
+  - first:
+      213: -1190127679463702167
+    second: modern-question-mark-pattern-background-help-support_93
+  - first:
+      213: -5519370820974934856
+    second: modern-question-mark-pattern-background-help-support_94
+  - first:
+      213: 6488847580527727175
+    second: modern-question-mark-pattern-background-help-support_95
+  - first:
+      213: -3118126356573298362
+    second: modern-question-mark-pattern-background-help-support_96
+  - first:
+      213: 480925532658682946
+    second: modern-question-mark-pattern-background-help-support_97
+  - first:
+      213: 5531075832441182887
+    second: modern-question-mark-pattern-background-help-support_98
+  - first:
+      213: -3244277107865290883
+    second: modern-question-mark-pattern-background-help-support_99
+  - first:
+      213: 1342386792595641631
+    second: modern-question-mark-pattern-background-help-support_100
+  - first:
+      213: -1312738520050879559
+    second: modern-question-mark-pattern-background-help-support_101
+  - first:
+      213: 6392048502183436218
+    second: modern-question-mark-pattern-background-help-support_102
+  - first:
+      213: 3203161657206371508
+    second: modern-question-mark-pattern-background-help-support_103
+  - first:
+      213: -2060467187601613946
+    second: modern-question-mark-pattern-background-help-support_104
+  - first:
+      213: -172580437825521538
+    second: modern-question-mark-pattern-background-help-support_105
+  - first:
+      213: -4725072409652768909
+    second: modern-question-mark-pattern-background-help-support_106
+  - first:
+      213: 5060717815248988934
+    second: modern-question-mark-pattern-background-help-support_107
+  - first:
+      213: -4386125719940728078
+    second: modern-question-mark-pattern-background-help-support_108
+  - first:
+      213: -475172473603376484
+    second: modern-question-mark-pattern-background-help-support_109
+  - first:
+      213: -6804203039642145038
+    second: modern-question-mark-pattern-background-help-support_110
+  - first:
+      213: -1935612839637703417
+    second: modern-question-mark-pattern-background-help-support_111
+  - first:
+      213: 7832535895797319529
+    second: modern-question-mark-pattern-background-help-support_112
+  - first:
+      213: 7231088018783016020
+    second: modern-question-mark-pattern-background-help-support_113
+  - first:
+      213: 4077736780955484523
+    second: modern-question-mark-pattern-background-help-support_114
+  - first:
+      213: -4410723131321611838
+    second: modern-question-mark-pattern-background-help-support_115
+  - first:
+      213: 6161952940565256731
+    second: modern-question-mark-pattern-background-help-support_116
+  - first:
+      213: 5048939729821592432
+    second: modern-question-mark-pattern-background-help-support_117
+  - first:
+      213: -2453187573710526613
+    second: modern-question-mark-pattern-background-help-support_118
+  - first:
+      213: 9194038269929658108
+    second: modern-question-mark-pattern-background-help-support_119
+  - first:
+      213: 4431463267268141231
+    second: modern-question-mark-pattern-background-help-support_120
+  - first:
+      213: -8931704709154666024
+    second: modern-question-mark-pattern-background-help-support_121
+  - first:
+      213: 4387285338014662627
+    second: modern-question-mark-pattern-background-help-support_122
+  - first:
+      213: 3719281184217073711
+    second: modern-question-mark-pattern-background-help-support_123
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: modern-question-mark-pattern-background-help-support_0
+      rect:
+        serializedVersion: 2
+        x: 571
+        y: 1835
+        width: 96
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1d8e1d72ccae4580800000000000000
+      internalID: -8840939067158917860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern-question-mark-pattern-background-help-support_1
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 1878
+        width: 68
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 570a3a3e1f3f589b0800000000000000
+      internalID: -5078384784558546827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern-question-mark-pattern-background-help-support_2
+      rect:
+        serializedVersion: 2
+        x: 1212
+        y: 1708
+        width: 279
+        height: 200
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e151362129a02090800000000000000
+      internalID: -8061257373153406490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern-question-mark-pattern-background-help-support_3
+      rect:
+        serializedVersion: 2
+        x: 1214
+        y: 1887
+        width: 48
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f06089e682916a6c0800000000000000
+      internalID: -4132587946621008369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern-question-mark-pattern-background-help-support_4
+      rect:
+        serializedVersion: 2
+        x: 1265
+        y: 1796
+        width: 266
+        height: 197
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a86daae1ae083750800000000000000
+      internalID: 6284789368585283750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern-question-mark-pattern-background-help-support_5
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 1677
+        width: 179
+        height: 201
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca32e769e6a8b4890800000000000000
+      internalID: -7472726949115321428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern-question-mark-pattern-background-help-support_6
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 1790
+        width: 70
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bccd471a35102c540800000000000000
+      internalID: 5026581592801598667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern-question-mark-pattern-background-help-support_7
+      rect:
+        serializedVersion: 2
+        x: 910
+        y: 1714
+        width: 173
+        height: 168
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4ac8bc2799f74490800000000000000
+      internalID: -7761961005064074674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern-question-mark-pattern-background-help-support_8
+      rect:
+        serializedVersion: 2
+        x: 1210
+        y: 1828
+        width: 8
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 724b80ba01767e8d0800000000000000
+      internalID: -2817169720610343897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern-question-mark-pattern-background-help-support_9
+      rect:
+        serializedVersion: 2
+        x: 1803
+        y: 1817
+        width: 40
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36cc7b8af7c8f3440800000000000000
+      internalID: 4917803798031223907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern-question-mark-pattern-background-help-support_10
+      rect:
+        serializedVersion: 2
+        x: 606
+        y: 1815
+        width: 45
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebdae260f0bd514a0800000000000000
+      internalID: -6623146819403731522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern-question-mark-pattern-background-help-support_11
+      rect:
+        serializedVersion: 2
+        x: 1709
+        y: 1815
+        width: 56
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91743a619f5d57c90800000000000000
+      internalID: -7172591565714274535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern-question-mark-pattern-background-help-support_12
+      rect:
+        serializedVersion: 2
+        x: 1787
+        y: 1812
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73fc995fa65b31590800000000000000
+      internalID: -7704615066509127881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern-question-mark-pattern-background-help-support_13
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 1710
+        width: 75
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2babe0399ff465820800000000000000
+      internalID: 2906598542846900914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern-question-mark-pattern-background-help-support_14
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 1735
+        width: 66
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75a22ee5cf3d35a30800000000000000
+      internalID: 4202935958143904343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern-question-mark-pattern-background-help-support_15
+      rect:
+        serializedVersion: 2
+        x: 1811
+        y: 1765
+        width: 19
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6907d423e35e8c30800000000000000
+      internalID: 4363517324009343340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern-question-mark-pattern-background-help-support_16
+      rect:
+        serializedVersion: 2
+        x: 1822
+        y: 1784
+        width: 24
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62d794f2140d57620800000000000000
+      internalID: 2771350124101205286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern-question-mark-pattern-background-help-support_17
+      rect:
+        serializedVersion: 2
+        x: 633
+        y: 1721
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 746a461e417ff1ed0800000000000000
+      internalID: -2440960803958643129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern-question-mark-pattern-background-help-support_18
+      rect:
+        serializedVersion: 2
+        x: 643
+        y: 1709
+        width: 72
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c253f8f4714429ec0800000000000000
+      internalID: -3561709488386919124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern-question-mark-pattern-background-help-support_19
+      rect:
+        serializedVersion: 2
+        x: 887
+        y: 1654
+        width: 82
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 380eeca494fdea460800000000000000
+      internalID: 7254981555621126275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern-question-mark-pattern-background-help-support_20
+      rect:
+        serializedVersion: 2
+        x: 1732
+        y: 1723
+        width: 51
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 440a1edf16ab52820800000000000000
+      internalID: 2892923265689428036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern-question-mark-pattern-background-help-support_21
+      rect:
+        serializedVersion: 2
+        x: 478
+        y: 1622
+        width: 73
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04a35a51f2f790e20800000000000000
+      internalID: 3317322440738421312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern-question-mark-pattern-background-help-support_22
+      rect:
+        serializedVersion: 2
+        x: 570
+        y: 1675
+        width: 67
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40995feb7627d2f80800000000000000
+      internalID: -8129715962422912764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern-question-mark-pattern-background-help-support_23
+      rect:
+        serializedVersion: 2
+        x: 708
+        y: 1666
+        width: 10
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4ae52d523709e910800000000000000
+      internalID: 1867031433414306379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern-question-mark-pattern-background-help-support_24
+      rect:
+        serializedVersion: 2
+        x: 1334
+        y: 1584
+        width: 122
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 806fd945fa7795ac0800000000000000
+      internalID: -3865927210198239736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern-question-mark-pattern-background-help-support_25
+      rect:
+        serializedVersion: 2
+        x: 1739
+        y: 1672
+        width: 70
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec155aa1493208fe0800000000000000
+      internalID: -1188911182616636978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern-question-mark-pattern-background-help-support_26
+      rect:
+        serializedVersion: 2
+        x: 589
+        y: 1612
+        width: 54
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bc723a55c82d8b20800000000000000
+      internalID: 3138209343434030258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern-question-mark-pattern-background-help-support_27
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 1252
+        width: 248
+        height: 270
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21d0cebe1782dd720800000000000000
+      internalID: 2872496607086775570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern-question-mark-pattern-background-help-support_28
+      rect:
+        serializedVersion: 2
+        x: 661
+        y: 1514
+        width: 53
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c3f618e41f7b19f0800000000000000
+      internalID: -496663606124416061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern-question-mark-pattern-background-help-support_29
+      rect:
+        serializedVersion: 2
+        x: 1377
+        y: 1269
+        width: 297
+        height: 318
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b30f771123a4b050800000000000000
+      internalID: 5815452381365601206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern-question-mark-pattern-background-help-support_30
+      rect:
+        serializedVersion: 2
+        x: 580
+        y: 1412
+        width: 149
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8486e268c239e0db0800000000000000
+      internalID: -4823756331428190136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern-question-mark-pattern-background-help-support_31
+      rect:
+        serializedVersion: 2
+        x: 589
+        y: 1472
+        width: 34
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d9ce9dc07724d270800000000000000
+      internalID: 8274281780825999830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern-question-mark-pattern-background-help-support_32
+      rect:
+        serializedVersion: 2
+        x: 732
+        y: 1474
+        width: 56
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc15fd088c7e251d0800000000000000
+      internalID: -3363371123350744629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern-question-mark-pattern-background-help-support_33
+      rect:
+        serializedVersion: 2
+        x: 792
+        y: 1436
+        width: 24
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f02c4a170a1c3a00800000000000000
+      internalID: 737493056790208753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern-question-mark-pattern-background-help-support_34
+      rect:
+        serializedVersion: 2
+        x: 813
+        y: 1428
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 335bd7eae6e4c7ac0800000000000000
+      internalID: -3856120943655144141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern-question-mark-pattern-background-help-support_35
+      rect:
+        serializedVersion: 2
+        x: 1115
+        y: 1414
+        width: 18
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd7d0580caffd04b0800000000000000
+      internalID: -5472436857846310945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern-question-mark-pattern-background-help-support_36
+      rect:
+        serializedVersion: 2
+        x: 1130
+        y: 1442
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5a71a2d20d1d6e70800000000000000
+      internalID: 9109969519201319517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern-question-mark-pattern-background-help-support_37
+      rect:
+        serializedVersion: 2
+        x: 1166
+        y: 1435
+        width: 20
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 548862831cf063b10800000000000000
+      internalID: 1960772010311583813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern-question-mark-pattern-background-help-support_38
+      rect:
+        serializedVersion: 2
+        x: 1732
+        y: 1381
+        width: 36
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b71084ec122ff8b0800000000000000
+      internalID: -5116333144181565515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern-question-mark-pattern-background-help-support_39
+      rect:
+        serializedVersion: 2
+        x: 689
+        y: 1379
+        width: 40
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a852204730da027a0800000000000000
+      internalID: -6403928439778040438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern-question-mark-pattern-background-help-support_40
+      rect:
+        serializedVersion: 2
+        x: 1011
+        y: 1371
+        width: 123
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 311424d42aca63e00800000000000000
+      internalID: 1024195778354233619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern-question-mark-pattern-background-help-support_41
+      rect:
+        serializedVersion: 2
+        x: 1143
+        y: 1390
+        width: 46
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 036faa689cf5f1fe0800000000000000
+      internalID: -1216148055214328272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern-question-mark-pattern-background-help-support_42
+      rect:
+        serializedVersion: 2
+        x: 1856
+        y: 1408
+        width: 23
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8b8454fa4077e340800000000000000
+      internalID: 4893002987390405517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern-question-mark-pattern-background-help-support_43
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 1267
+        width: 109
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec83460709c59d350800000000000000
+      internalID: 6041962150524893390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern-question-mark-pattern-background-help-support_44
+      rect:
+        serializedVersion: 2
+        x: 610
+        y: 1322
+        width: 76
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 390e5840288f16b30800000000000000
+      internalID: 4278974358284001427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern-question-mark-pattern-background-help-support_45
+      rect:
+        serializedVersion: 2
+        x: 632
+        y: 1291
+        width: 193
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40f9659d745885700800000000000000
+      internalID: 529319499851538180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern-question-mark-pattern-background-help-support_46
+      rect:
+        serializedVersion: 2
+        x: 1041
+        y: 1262
+        width: 117
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 510fd11cea73ca5d0800000000000000
+      internalID: -3050001623932866539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern-question-mark-pattern-background-help-support_47
+      rect:
+        serializedVersion: 2
+        x: 1258
+        y: 1262
+        width: 135
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45c22a539b1661c70800000000000000
+      internalID: 8941441558287363156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern-question-mark-pattern-background-help-support_48
+      rect:
+        serializedVersion: 2
+        x: 1738
+        y: 1304
+        width: 104
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab649f52fee6a7700800000000000000
+      internalID: 538865078837528250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern-question-mark-pattern-background-help-support_49
+      rect:
+        serializedVersion: 2
+        x: 1887
+        y: 1348
+        width: 24
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 581af9d7c2557d330800000000000000
+      internalID: 3735548065501651333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern-question-mark-pattern-background-help-support_50
+      rect:
+        serializedVersion: 2
+        x: 1011
+        y: 1321
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c42c3921fd600b40800000000000000
+      internalID: 5404440435390948549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern-question-mark-pattern-background-help-support_51
+      rect:
+        serializedVersion: 2
+        x: 1847
+        y: 1280
+        width: 64
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f57812303670c3e0800000000000000
+      internalID: -2035497082200492551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern-question-mark-pattern-background-help-support_52
+      rect:
+        serializedVersion: 2
+        x: 563
+        y: 1203
+        width: 116
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 926d635b4a6f66b20800000000000000
+      internalID: 3127458178530727465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern-question-mark-pattern-background-help-support_53
+      rect:
+        serializedVersion: 2
+        x: 1690
+        y: 1220
+        width: 53
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5beea8a40058beea0800000000000000
+      internalID: -5842429855285973323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern-question-mark-pattern-background-help-support_54
+      rect:
+        serializedVersion: 2
+        x: 1766
+        y: 1283
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a689cbeadf9cd4350800000000000000
+      internalID: 6002675969750243434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern-question-mark-pattern-background-help-support_55
+      rect:
+        serializedVersion: 2
+        x: 1774
+        y: 1274
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32870e5b1d6613180800000000000000
+      internalID: -9137409118072440797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern-question-mark-pattern-background-help-support_56
+      rect:
+        serializedVersion: 2
+        x: 1787
+        y: 1273
+        width: 59
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7063fbc670ceb6210800000000000000
+      internalID: 1327414031824139783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern-question-mark-pattern-background-help-support_57
+      rect:
+        serializedVersion: 2
+        x: 1741
+        y: 1212
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acfb9d3bacca30340800000000000000
+      internalID: 4828893212072067018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern-question-mark-pattern-background-help-support_58
+      rect:
+        serializedVersion: 2
+        x: 1750
+        y: 1222
+        width: 31
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfb2298407e67a900800000000000000
+      internalID: 695646095984962557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern-question-mark-pattern-background-help-support_59
+      rect:
+        serializedVersion: 2
+        x: 1730
+        y: 1213
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f0112f7f6f671ff0800000000000000
+      internalID: -65461144908656391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern-question-mark-pattern-background-help-support_60
+      rect:
+        serializedVersion: 2
+        x: 1282
+        y: 1101
+        width: 110
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92ee965fac24cd990800000000000000
+      internalID: -7359934251562045911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern-question-mark-pattern-background-help-support_61
+      rect:
+        serializedVersion: 2
+        x: 1427
+        y: 1168
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31c19a9f86bb90760800000000000000
+      internalID: 7424671520236575763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern-question-mark-pattern-background-help-support_62
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 1084
+        width: 31
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8210909f983a0ab0800000000000000
+      internalID: -5041154574911532406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern-question-mark-pattern-background-help-support_63
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 983
+        width: 171
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc0750fa282d8fb00800000000000000
+      internalID: 862670787365400783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern-question-mark-pattern-background-help-support_64
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 1018
+        width: 125
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d885a270983e3d310800000000000000
+      internalID: 1428735684476819597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern-question-mark-pattern-background-help-support_65
+      rect:
+        serializedVersion: 2
+        x: 763
+        y: 793
+        width: 316
+        height: 335
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f2036dab5d5668d0800000000000000
+      internalID: -2853490665560276235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern-question-mark-pattern-background-help-support_66
+      rect:
+        serializedVersion: 2
+        x: 1057
+        y: 995
+        width: 145
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfad7b7eee806cf00800000000000000
+      internalID: 1136605778140453629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern-question-mark-pattern-background-help-support_67
+      rect:
+        serializedVersion: 2
+        x: 1305
+        y: 1088
+        width: 22
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f3b6b22a9d5cf470800000000000000
+      internalID: 8429715519119471609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern-question-mark-pattern-background-help-support_68
+      rect:
+        serializedVersion: 2
+        x: 1333
+        y: 1058
+        width: 113
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 515d7889aa290ec00800000000000000
+      internalID: 927902784639456533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern-question-mark-pattern-background-help-support_69
+      rect:
+        serializedVersion: 2
+        x: 1493
+        y: 966
+        width: 58
+        height: 177
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0e75ca419f8f3650800000000000000
+      internalID: 6214843864982060554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern-question-mark-pattern-background-help-support_70
+      rect:
+        serializedVersion: 2
+        x: 483
+        y: 913
+        width: 164
+        height: 154
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b426d332ad17dd50800000000000000
+      internalID: 6761905948011668656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern-question-mark-pattern-background-help-support_71
+      rect:
+        serializedVersion: 2
+        x: 1416
+        y: 1032
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5df6ef11704eb3030800000000000000
+      internalID: 3475622256464261077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern-question-mark-pattern-background-help-support_72
+      rect:
+        serializedVersion: 2
+        x: 1428
+        y: 1041
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c64a07c47acd59a80800000000000000
+      internalID: -8460613713845509012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern-question-mark-pattern-background-help-support_73
+      rect:
+        serializedVersion: 2
+        x: 1683
+        y: 982
+        width: 51
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c719272afc4e4da60800000000000000
+      internalID: 7698029243517800828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern-question-mark-pattern-background-help-support_74
+      rect:
+        serializedVersion: 2
+        x: 1315
+        y: 960
+        width: 64
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 209fa929cf3857810800000000000000
+      internalID: 1762459950000044290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern-question-mark-pattern-background-help-support_75
+      rect:
+        serializedVersion: 2
+        x: 1384
+        y: 1022
+        width: 21
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9195e571cf89d6f0800000000000000
+      internalID: -659337809363627617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern-question-mark-pattern-background-help-support_76
+      rect:
+        serializedVersion: 2
+        x: 1715
+        y: 964
+        width: 55
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e0c2695b7b01dfd0800000000000000
+      internalID: -2319059708710567712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern-question-mark-pattern-background-help-support_77
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 848
+        width: 149
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4418c8be66a9eac0800000000000000
+      internalID: -3825343413997792179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern-question-mark-pattern-background-help-support_78
+      rect:
+        serializedVersion: 2
+        x: 1475
+        y: 959
+        width: 22
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c898adde38b4abb0800000000000000
+      internalID: -4925609512290182967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern-question-mark-pattern-background-help-support_79
+      rect:
+        serializedVersion: 2
+        x: 1730
+        y: 923
+        width: 46
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d8649193b0c424b0800000000000000
+      internalID: -5466032170246838056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern-question-mark-pattern-background-help-support_80
+      rect:
+        serializedVersion: 2
+        x: 1782
+        y: 961
+        width: 15
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 582ed978b906b09a0800000000000000
+      internalID: -6265808235444444539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern-question-mark-pattern-background-help-support_81
+      rect:
+        serializedVersion: 2
+        x: 1790
+        y: 936
+        width: 8
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 240aaf1dc6143dac0800000000000000
+      internalID: -3831646922327023550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern-question-mark-pattern-background-help-support_82
+      rect:
+        serializedVersion: 2
+        x: 1833
+        y: 941
+        width: 39
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c90b66d83244d7a0800000000000000
+      internalID: -6353380362429986364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern-question-mark-pattern-background-help-support_83
+      rect:
+        serializedVersion: 2
+        x: 1264
+        y: 832
+        width: 125
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d42683ea23de4c80800000000000000
+      internalID: -8336493679056902958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern-question-mark-pattern-background-help-support_84
+      rect:
+        serializedVersion: 2
+        x: 1368
+        y: 928
+        width: 58
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 243d6eefa40e69fc0800000000000000
+      internalID: -3488354248643128510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern-question-mark-pattern-background-help-support_85
+      rect:
+        serializedVersion: 2
+        x: 1786
+        y: 891
+        width: 13
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95b6edd68b898e590800000000000000
+      internalID: -7644692449576719527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern-question-mark-pattern-background-help-support_86
+      rect:
+        serializedVersion: 2
+        x: 1827
+        y: 924
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3640f623e580e0d0800000000000000
+      internalID: -3395566908380002757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern-question-mark-pattern-background-help-support_87
+      rect:
+        serializedVersion: 2
+        x: 1892
+        y: 905
+        width: 8
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bfa1d8f5ae28b4d0800000000000000
+      internalID: -3118691451575095373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern-question-mark-pattern-background-help-support_88
+      rect:
+        serializedVersion: 2
+        x: 581
+        y: 854
+        width: 71
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39141ea68fcf1ddf0800000000000000
+      internalID: -157066368106020461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern-question-mark-pattern-background-help-support_89
+      rect:
+        serializedVersion: 2
+        x: 1723
+        y: 820
+        width: 101
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a62358dbc2c2199e0800000000000000
+      internalID: -1616462220579491222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern-question-mark-pattern-background-help-support_90
+      rect:
+        serializedVersion: 2
+        x: 1827
+        y: 830
+        width: 70
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 628e2153066e89470800000000000000
+      internalID: 8401718405741340710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern-question-mark-pattern-background-help-support_91
+      rect:
+        serializedVersion: 2
+        x: 1194
+        y: 738
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9400f56a90825910800000000000000
+      internalID: 1824662199662019743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern-question-mark-pattern-background-help-support_92
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 742
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a71bd003e9862b30800000000000000
+      internalID: 4262245705417693090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern-question-mark-pattern-background-help-support_93
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 661
+        width: 81
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 961c43c5e21db7fe0800000000000000
+      internalID: -1190127679463702167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern-question-mark-pattern-background-help-support_94
+      rect:
+        serializedVersion: 2
+        x: 817
+        y: 627
+        width: 111
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b402203b714763b0800000000000000
+      internalID: -5519370820974934856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern-question-mark-pattern-background-help-support_95
+      rect:
+        serializedVersion: 2
+        x: 1143
+        y: 609
+        width: 146
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 742120fbe740d0a50800000000000000
+      internalID: 6488847580527727175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern-question-mark-pattern-background-help-support_96
+      rect:
+        serializedVersion: 2
+        x: 1150
+        y: 687
+        width: 45
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6416aa769903ab4d0800000000000000
+      internalID: -3118126356573298362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern-question-mark-pattern-background-help-support_97
+      rect:
+        serializedVersion: 2
+        x: 1314
+        y: 567
+        width: 69
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24c498159379ca600800000000000000
+      internalID: 480925532658682946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern-question-mark-pattern-background-help-support_98
+      rect:
+        serializedVersion: 2
+        x: 1533
+        y: 433
+        width: 276
+        height: 307
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7aa976a2a2452cc40800000000000000
+      internalID: 5531075832441182887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern-question-mark-pattern-background-help-support_99
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 462
+        width: 217
+        height: 192
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d77f1c8c8230af2d0800000000000000
+      internalID: -3244277107865290883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern-question-mark-pattern-background-help-support_100
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 449
+        width: 224
+        height: 226
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f15d6d3fcad11a210800000000000000
+      internalID: 1342386792595641631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern-question-mark-pattern-background-help-support_101
+      rect:
+        serializedVersion: 2
+        x: 1255
+        y: 550
+        width: 35
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b3356d654738cde0800000000000000
+      internalID: -1312738520050879559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern-question-mark-pattern-background-help-support_102
+      rect:
+        serializedVersion: 2
+        x: 1284
+        y: 557
+        width: 18
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abf16b70f3e15b850800000000000000
+      internalID: 6392048502183436218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern-question-mark-pattern-background-help-support_103
+      rect:
+        serializedVersion: 2
+        x: 1300
+        y: 510
+        width: 70
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b4ffef5e8ae37c20800000000000000
+      internalID: 3203161657206371508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern-question-mark-pattern-background-help-support_104
+      rect:
+        serializedVersion: 2
+        x: 1807
+        y: 473
+        width: 119
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68b58ab7200c763e0800000000000000
+      internalID: -2060467187601613946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern-question-mark-pattern-background-help-support_105
+      rect:
+        serializedVersion: 2
+        x: 1272
+        y: 460
+        width: 47
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e787a34910fda9df0800000000000000
+      internalID: -172580437825521538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern-question-mark-pattern-background-help-support_106
+      rect:
+        serializedVersion: 2
+        x: 1342
+        y: 476
+        width: 36
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37fc5ac8dab2d6eb0800000000000000
+      internalID: -4725072409652768909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern-question-mark-pattern-background-help-support_107
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 312
+        width: 39
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60b28664a084b3640800000000000000
+      internalID: 5060717815248988934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern-question-mark-pattern-background-help-support_108
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 186
+        width: 203
+        height: 199
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fa7aba75e95123c0800000000000000
+      internalID: -4386125719940728078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern-question-mark-pattern-background-help-support_109
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 93
+        width: 244
+        height: 274
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9ab3df1729d769f0800000000000000
+      internalID: -475172473603376484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern-question-mark-pattern-background-help-support_110
+      rect:
+        serializedVersion: 2
+        x: 1416
+        y: 367
+        width: 70
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fe2f7ab26d9291a0800000000000000
+      internalID: -6804203039642145038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern-question-mark-pattern-background-help-support_111
+      rect:
+        serializedVersion: 2
+        x: 1645
+        y: 272
+        width: 131
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 705a5bea0625325e0800000000000000
+      internalID: -1935612839637703417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern-question-mark-pattern-background-help-support_112
+      rect:
+        serializedVersion: 2
+        x: 1413
+        y: 338
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 967ce7f06e1c2bc60800000000000000
+      internalID: 7832535895797319529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern-question-mark-pattern-background-help-support_113
+      rect:
+        serializedVersion: 2
+        x: 1415
+        y: 293
+        width: 83
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 454152bbd3cf95460800000000000000
+      internalID: 7231088018783016020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern-question-mark-pattern-background-help-support_114
+      rect:
+        serializedVersion: 2
+        x: 558
+        y: 235
+        width: 120
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b61856c5ff7079830800000000000000
+      internalID: 4077736780955484523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern-question-mark-pattern-background-help-support_115
+      rect:
+        serializedVersion: 2
+        x: 1411
+        y: 312
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c90afa5ea6f9c2c0800000000000000
+      internalID: -4410723131321611838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern-question-mark-pattern-background-help-support_116
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 133
+        width: 153
+        height: 173
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1ad0115d87a38550800000000000000
+      internalID: 6161952940565256731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern-question-mark-pattern-background-help-support_117
+      rect:
+        serializedVersion: 2
+        x: 875
+        y: 206
+        width: 100
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07b6f501fef611640800000000000000
+      internalID: 5048939729821592432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern-question-mark-pattern-background-help-support_118
+      rect:
+        serializedVersion: 2
+        x: 1320
+        y: 78
+        width: 240
+        height: 204
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b67e49536e684fdd0800000000000000
+      internalID: -2453187573710526613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern-question-mark-pattern-background-help-support_119
+      rect:
+        serializedVersion: 2
+        x: 1411
+        y: 279
+        width: 27
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf6118a2819c79f70800000000000000
+      internalID: 9194038269929658108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern-question-mark-pattern-background-help-support_120
+      rect:
+        serializedVersion: 2
+        x: 1688
+        y: 32
+        width: 279
+        height: 271
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa0a5b8dc58bf7d30800000000000000
+      internalID: 4431463267268141231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern-question-mark-pattern-background-help-support_121
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 188
+        width: 58
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d90724a3e53c0480800000000000000
+      internalID: -8931704709154666024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern-question-mark-pattern-background-help-support_122
+      rect:
+        serializedVersion: 2
+        x: 546
+        y: 148
+        width: 191
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3efb4a425c4c2ec30800000000000000
+      internalID: 4387285338014662627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: modern-question-mark-pattern-background-help-support_123
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 66
+        width: 119
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f288d0d088a8d9330800000000000000
+      internalID: 3719281184217073711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      modern-question-mark-pattern-background-help-support_0: -8840939067158917860
+      modern-question-mark-pattern-background-help-support_1: -5078384784558546827
+      modern-question-mark-pattern-background-help-support_10: -6623146819403731522
+      modern-question-mark-pattern-background-help-support_100: 1342386792595641631
+      modern-question-mark-pattern-background-help-support_101: -1312738520050879559
+      modern-question-mark-pattern-background-help-support_102: 6392048502183436218
+      modern-question-mark-pattern-background-help-support_103: 3203161657206371508
+      modern-question-mark-pattern-background-help-support_104: -2060467187601613946
+      modern-question-mark-pattern-background-help-support_105: -172580437825521538
+      modern-question-mark-pattern-background-help-support_106: -4725072409652768909
+      modern-question-mark-pattern-background-help-support_107: 5060717815248988934
+      modern-question-mark-pattern-background-help-support_108: -4386125719940728078
+      modern-question-mark-pattern-background-help-support_109: -475172473603376484
+      modern-question-mark-pattern-background-help-support_11: -7172591565714274535
+      modern-question-mark-pattern-background-help-support_110: -6804203039642145038
+      modern-question-mark-pattern-background-help-support_111: -1935612839637703417
+      modern-question-mark-pattern-background-help-support_112: 7832535895797319529
+      modern-question-mark-pattern-background-help-support_113: 7231088018783016020
+      modern-question-mark-pattern-background-help-support_114: 4077736780955484523
+      modern-question-mark-pattern-background-help-support_115: -4410723131321611838
+      modern-question-mark-pattern-background-help-support_116: 6161952940565256731
+      modern-question-mark-pattern-background-help-support_117: 5048939729821592432
+      modern-question-mark-pattern-background-help-support_118: -2453187573710526613
+      modern-question-mark-pattern-background-help-support_119: 9194038269929658108
+      modern-question-mark-pattern-background-help-support_12: -7704615066509127881
+      modern-question-mark-pattern-background-help-support_120: 4431463267268141231
+      modern-question-mark-pattern-background-help-support_121: -8931704709154666024
+      modern-question-mark-pattern-background-help-support_122: 4387285338014662627
+      modern-question-mark-pattern-background-help-support_123: 3719281184217073711
+      modern-question-mark-pattern-background-help-support_13: 2906598542846900914
+      modern-question-mark-pattern-background-help-support_14: 4202935958143904343
+      modern-question-mark-pattern-background-help-support_15: 4363517324009343340
+      modern-question-mark-pattern-background-help-support_16: 2771350124101205286
+      modern-question-mark-pattern-background-help-support_17: -2440960803958643129
+      modern-question-mark-pattern-background-help-support_18: -3561709488386919124
+      modern-question-mark-pattern-background-help-support_19: 7254981555621126275
+      modern-question-mark-pattern-background-help-support_2: -8061257373153406490
+      modern-question-mark-pattern-background-help-support_20: 2892923265689428036
+      modern-question-mark-pattern-background-help-support_21: 3317322440738421312
+      modern-question-mark-pattern-background-help-support_22: -8129715962422912764
+      modern-question-mark-pattern-background-help-support_23: 1867031433414306379
+      modern-question-mark-pattern-background-help-support_24: -3865927210198239736
+      modern-question-mark-pattern-background-help-support_25: -1188911182616636978
+      modern-question-mark-pattern-background-help-support_26: 3138209343434030258
+      modern-question-mark-pattern-background-help-support_27: 2872496607086775570
+      modern-question-mark-pattern-background-help-support_28: -496663606124416061
+      modern-question-mark-pattern-background-help-support_29: 5815452381365601206
+      modern-question-mark-pattern-background-help-support_3: -4132587946621008369
+      modern-question-mark-pattern-background-help-support_30: -4823756331428190136
+      modern-question-mark-pattern-background-help-support_31: 8274281780825999830
+      modern-question-mark-pattern-background-help-support_32: -3363371123350744629
+      modern-question-mark-pattern-background-help-support_33: 737493056790208753
+      modern-question-mark-pattern-background-help-support_34: -3856120943655144141
+      modern-question-mark-pattern-background-help-support_35: -5472436857846310945
+      modern-question-mark-pattern-background-help-support_36: 9109969519201319517
+      modern-question-mark-pattern-background-help-support_37: 1960772010311583813
+      modern-question-mark-pattern-background-help-support_38: -5116333144181565515
+      modern-question-mark-pattern-background-help-support_39: -6403928439778040438
+      modern-question-mark-pattern-background-help-support_4: 6284789368585283750
+      modern-question-mark-pattern-background-help-support_40: 1024195778354233619
+      modern-question-mark-pattern-background-help-support_41: -1216148055214328272
+      modern-question-mark-pattern-background-help-support_42: 4893002987390405517
+      modern-question-mark-pattern-background-help-support_43: 6041962150524893390
+      modern-question-mark-pattern-background-help-support_44: 4278974358284001427
+      modern-question-mark-pattern-background-help-support_45: 529319499851538180
+      modern-question-mark-pattern-background-help-support_46: -3050001623932866539
+      modern-question-mark-pattern-background-help-support_47: 8941441558287363156
+      modern-question-mark-pattern-background-help-support_48: 538865078837528250
+      modern-question-mark-pattern-background-help-support_49: 3735548065501651333
+      modern-question-mark-pattern-background-help-support_5: -7472726949115321428
+      modern-question-mark-pattern-background-help-support_50: 5404440435390948549
+      modern-question-mark-pattern-background-help-support_51: -2035497082200492551
+      modern-question-mark-pattern-background-help-support_52: 3127458178530727465
+      modern-question-mark-pattern-background-help-support_53: -5842429855285973323
+      modern-question-mark-pattern-background-help-support_54: 6002675969750243434
+      modern-question-mark-pattern-background-help-support_55: -9137409118072440797
+      modern-question-mark-pattern-background-help-support_56: 1327414031824139783
+      modern-question-mark-pattern-background-help-support_57: 4828893212072067018
+      modern-question-mark-pattern-background-help-support_58: 695646095984962557
+      modern-question-mark-pattern-background-help-support_59: -65461144908656391
+      modern-question-mark-pattern-background-help-support_6: 5026581592801598667
+      modern-question-mark-pattern-background-help-support_60: -7359934251562045911
+      modern-question-mark-pattern-background-help-support_61: 7424671520236575763
+      modern-question-mark-pattern-background-help-support_62: -5041154574911532406
+      modern-question-mark-pattern-background-help-support_63: 862670787365400783
+      modern-question-mark-pattern-background-help-support_64: 1428735684476819597
+      modern-question-mark-pattern-background-help-support_65: -2853490665560276235
+      modern-question-mark-pattern-background-help-support_66: 1136605778140453629
+      modern-question-mark-pattern-background-help-support_67: 8429715519119471609
+      modern-question-mark-pattern-background-help-support_68: 927902784639456533
+      modern-question-mark-pattern-background-help-support_69: 6214843864982060554
+      modern-question-mark-pattern-background-help-support_7: -7761961005064074674
+      modern-question-mark-pattern-background-help-support_70: 6761905948011668656
+      modern-question-mark-pattern-background-help-support_71: 3475622256464261077
+      modern-question-mark-pattern-background-help-support_72: -8460613713845509012
+      modern-question-mark-pattern-background-help-support_73: 7698029243517800828
+      modern-question-mark-pattern-background-help-support_74: 1762459950000044290
+      modern-question-mark-pattern-background-help-support_75: -659337809363627617
+      modern-question-mark-pattern-background-help-support_76: -2319059708710567712
+      modern-question-mark-pattern-background-help-support_77: -3825343413997792179
+      modern-question-mark-pattern-background-help-support_78: -4925609512290182967
+      modern-question-mark-pattern-background-help-support_79: -5466032170246838056
+      modern-question-mark-pattern-background-help-support_8: -2817169720610343897
+      modern-question-mark-pattern-background-help-support_80: -6265808235444444539
+      modern-question-mark-pattern-background-help-support_81: -3831646922327023550
+      modern-question-mark-pattern-background-help-support_82: -6353380362429986364
+      modern-question-mark-pattern-background-help-support_83: -8336493679056902958
+      modern-question-mark-pattern-background-help-support_84: -3488354248643128510
+      modern-question-mark-pattern-background-help-support_85: -7644692449576719527
+      modern-question-mark-pattern-background-help-support_86: -3395566908380002757
+      modern-question-mark-pattern-background-help-support_87: -3118691451575095373
+      modern-question-mark-pattern-background-help-support_88: -157066368106020461
+      modern-question-mark-pattern-background-help-support_89: -1616462220579491222
+      modern-question-mark-pattern-background-help-support_9: 4917803798031223907
+      modern-question-mark-pattern-background-help-support_90: 8401718405741340710
+      modern-question-mark-pattern-background-help-support_91: 1824662199662019743
+      modern-question-mark-pattern-background-help-support_92: 4262245705417693090
+      modern-question-mark-pattern-background-help-support_93: -1190127679463702167
+      modern-question-mark-pattern-background-help-support_94: -5519370820974934856
+      modern-question-mark-pattern-background-help-support_95: 6488847580527727175
+      modern-question-mark-pattern-background-help-support_96: -3118126356573298362
+      modern-question-mark-pattern-background-help-support_97: 480925532658682946
+      modern-question-mark-pattern-background-help-support_98: 5531075832441182887
+      modern-question-mark-pattern-background-help-support_99: -3244277107865290883
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

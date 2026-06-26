@@ -1,0 +1,252 @@
+[
+  {
+    "QuestionText": "¿Cuál es el planeta más grande del sistema solar?",
+    "Options": ["Marte", "Júpiter", "Saturno", "Venus"],
+    "CorrectOptionIndex": 1
+  },
+  {
+    "QuestionText": "¿Cuál es el planeta más pequeño del sistema solar?",
+    "Options": ["Plutón", "Mercurio", "Marte", "Venus"],
+    "CorrectOptionIndex": 1
+  },
+  {
+    "QuestionText": "¿Cuántos planetas tiene el sistema solar actualmente?",
+    "Options": ["7", "8", "9", "10"],
+    "CorrectOptionIndex": 1
+  },
+  {
+    "QuestionText": "¿Cuál es el planeta conocido como el planeta rojo?",
+    "Options": ["Júpiter", "Saturno", "Marte", "Neptuno"],
+    "CorrectOptionIndex": 2
+  },
+  {
+    "QuestionText": "¿Cuál es el planeta con los anillos más visibles?",
+    "Options": ["Júpiter", "Urano", "Neptuno", "Saturno"],
+    "CorrectOptionIndex": 3
+  },
+  {
+    "QuestionText": "¿Cuántas lunas tiene Marte?",
+    "Options": ["0", "1", "2", "4"],
+    "CorrectOptionIndex": 2
+  },
+  {
+    "QuestionText": "¿Cuál es el planeta más caliente del sistema solar?",
+    "Options": ["Mercurio", "Venus", "Marte", "Júpiter"],
+    "CorrectOptionIndex": 1
+  },
+  {
+    "QuestionText": "¿Cuál es el planeta más lejano del Sol?",
+    "Options": ["Urano", "Saturno", "Neptuno", "Júpiter"],
+    "CorrectOptionIndex": 2
+  },
+  {
+    "QuestionText": "¿Qué planeta tiene la tormenta conocida como la Gran Mancha Roja?",
+    "Options": ["Saturno", "Júpiter", "Neptuno", "Urano"],
+    "CorrectOptionIndex": 1
+  },
+  {
+    "QuestionText": "¿Cuál es la luna más grande del sistema solar?",
+    "Options": ["Europa", "Io", "Ganímedes", "Titán"],
+    "CorrectOptionIndex": 2
+  },
+  {
+    "QuestionText": "¿Quién pintó la Mona Lisa?",
+    "Options": ["Van Gogh", "Pablo Picasso", "Leonardo da Vinci", "Miguel Ángel"],
+    "CorrectOptionIndex": 2
+  },
+  {
+    "QuestionText": "¿Cuál es el océano más grande del planeta?",
+    "Options": ["Atlántico", "Índico", "Pacífico", "Ártico"],
+    "CorrectOptionIndex": 2
+  },
+  {
+    "QuestionText": "¿Cuál es la capital de Japón?",
+    "Options": ["Seúl", "Tokio", "Pekín", "Bangkok"],
+    "CorrectOptionIndex": 1
+  },
+  {
+    "QuestionText": "¿Cuál es el metal cuyo símbolo químico es Au?",
+    "Options": ["Plata", "Hierro", "Oro", "Cobre"],
+    "CorrectOptionIndex": 2
+  },
+  {
+    "QuestionText": "¿Cuál es el continente más grande?",
+    "Options": ["Europa", "América", "África", "Asia"],
+    "CorrectOptionIndex": 3
+  },
+  {
+    "QuestionText": "¿Qué gas necesitan principalmente las plantas para la fotosíntesis?",
+    "Options": ["Oxígeno", "Nitrógeno", "Dióxido de carbono", "Helio"],
+    "CorrectOptionIndex": 2
+  },
+  {
+    "QuestionText": "¿Quién escribió 'Don Quijote de la Mancha'?",
+    "Options": ["Gabriel García Márquez", "Miguel de Cervantes", "Julio Verne", "Mario Vargas Llosa"],
+    "CorrectOptionIndex": 1
+  },
+  {
+    "QuestionText": "¿Cuál es el país conocido por tener la Torre Eiffel?",
+    "Options": ["Italia", "España", "Francia", "Alemania"],
+    "CorrectOptionIndex": 2
+  },
+  {
+    "QuestionText": "¿Cuál es el resultado de 9 x 8?",
+    "Options": ["72", "81", "64", "69"],
+    "CorrectOptionIndex": 0
+  },
+  {
+    "QuestionText": "¿En qué año llegó el hombre a la Luna?",
+    "Options": ["1965", "1967", "1969", "1971"],
+    "CorrectOptionIndex": 2
+  },
+  {
+    "QuestionText": "¿Quién fue el primer presidente de Estados Unidos?",
+    "Options": ["Abraham Lincoln", "Thomas Jefferson", "Benjamin Franklin", "George Washington"],
+    "CorrectOptionIndex": 3
+  },
+  {
+    "QuestionText": "¿En qué año cayó el Muro de Berlín?",
+    "Options": ["1985", "1987", "1989", "1991"],
+    "CorrectOptionIndex": 2
+  },
+  {
+    "QuestionText": "¿Cuántos huesos tiene el cuerpo humano adulto?",
+    "Options": ["196", "206", "216", "226"],
+    "CorrectOptionIndex": 1
+  },
+  {
+    "QuestionText": "¿Cuál es el río más largo del mundo?",
+    "Options": ["Amazonas", "Nilo", "Yangtsé", "Misisipi"],
+    "CorrectOptionIndex": 1
+  },
+  {
+    "QuestionText": "¿Cuál es el país más grande del mundo por superficie?",
+    "Options": ["China", "Estados Unidos", "Canadá", "Rusia"],
+    "CorrectOptionIndex": 3
+  },
+  {
+    "QuestionText": "¿Quién formuló la teoría de la relatividad?",
+    "Options": ["Isaac Newton", "Albert Einstein", "Stephen Hawking", "Nikola Tesla"],
+    "CorrectOptionIndex": 1
+  },
+  {
+    "QuestionText": "¿En qué continente se encuentra Egipto?",
+    "Options": ["Asia", "África", "Europa", "América"],
+    "CorrectOptionIndex": 1
+  },
+  {
+    "QuestionText": "¿Cuál es el animal terrestre más rápido?",
+    "Options": ["León", "Guepardo", "Avestruz", "Antílope"],
+    "CorrectOptionIndex": 1
+  },
+  {
+    "QuestionText": "¿Qué ciudad fue destruida por el volcán Vesubio en el año 79 d.C.?",
+    "Options": ["Roma", "Atenas", "Pompeya", "Nápoles"],
+    "CorrectOptionIndex": 2
+  },
+  {
+    "QuestionText": "¿Cuántos colores tiene el arcoíris?",
+    "Options": ["5", "6", "7", "8"],
+    "CorrectOptionIndex": 2
+  },
+  {
+    "QuestionText": "¿Cuál es el pilar de POO que oculta los detalles internos de una clase?",
+    "Options": ["Herencia", "Abstracción", "Encapsulamiento", "Polimorfismo"],
+    "CorrectOptionIndex": 2
+  },
+  {
+    "QuestionText": "En C#, ¿qué símbolo se usa para heredar de una clase base?",
+    "Options": ["extends", "implements", ":", "base"],
+    "CorrectOptionIndex": 2
+  },
+  {
+    "QuestionText": "¿Qué modificador de acceso permite visibilidad solo en su clase y en las heredadas?",
+    "Options": ["public", "private", "protected", "internal"],
+    "CorrectOptionIndex": 2
+  },
+  {
+    "QuestionText": "¿Qué excepción se lanza cuando intentas acceder a un objeto null?",
+    "Options": ["IndexOutOfRangeException", "NullReferenceException", "ArgumentException", "StackOverflowException"],
+    "CorrectOptionIndex": 1
+  },
+  {
+    "QuestionText": "¿Qué método de Newtonsoft convierte texto JSON en objetos?",
+    "Options": ["JsonConvert.DeserializeObject", "Console.ReadLine", "ParseJson", "Convert.Json"],
+    "CorrectOptionIndex": 0
+  },
+  {
+    "QuestionText": "¿Qué símbolo se usa en C# para acceder a propiedades o métodos de un objeto?",
+    "Options": ["#", ".", "::", "&"],
+    "CorrectOptionIndex": 1
+  },
+  {
+    "QuestionText": "¿Qué estructura repite código mientras una condición sea verdadera?",
+    "Options": ["if", "switch", "while", "break"],
+    "CorrectOptionIndex": 2
+  },
+  {
+    "QuestionText": "¿Qué palabra clave en C# se usa para crear una clase?",
+    "Options": ["struct", "class", "new", "namespace"],
+    "CorrectOptionIndex": 1
+  },
+  {
+    "QuestionText": "¿Qué colección de C# permite almacenar múltiples elementos dinámicamente?",
+    "Options": ["List<T>", "bool", "Console", "namespace"],
+    "CorrectOptionIndex": 0
+  },
+  {
+    "QuestionText": "¿Qué palabra clave evita que una variable cambie su valor en C#?",
+    "Options": ["readonly", "const", "static", "sealed"],
+    "CorrectOptionIndex": 1
+  },
+  {
+    "QuestionText": "¿Qué lenguaje de programación se usa principalmente con Unity?",
+    "Options": ["Python", "Java", "C#", "Rust"],
+    "CorrectOptionIndex": 2
+  },
+  {
+    "QuestionText": "¿En qué juego aparece la frase 'It's dangerous to go alone! Take this'?",
+    "Options": ["Super Mario Bros", "The Legend of Zelda", "Metroid", "Donkey Kong"],
+    "CorrectOptionIndex": 1
+  },
+  {
+    "QuestionText": "¿En qué año fue lanzado oficialmente Minecraft?",
+    "Options": ["2008", "2009", "2011", "2013"],
+    "CorrectOptionIndex": 2
+  },
+  {
+    "QuestionText": "¿Cuántas Chaos Emeralds hay en la saga de Sonic?",
+    "Options": ["5", "6", "7", "8"],
+    "CorrectOptionIndex": 2
+  },
+  {
+    "QuestionText": "¿Cómo se llama la princesa que Mario rescata en la mayoría de sus aventuras?",
+    "Options": ["Zelda", "Peach", "Daisy", "Rosalina"],
+    "CorrectOptionIndex": 1
+  },
+  {
+    "QuestionText": "¿Cuál es el nombre del protagonista de The Legend of Zelda?",
+    "Options": ["Zelda", "Ganon", "Link", "Sheik"],
+    "CorrectOptionIndex": 2
+  },
+  {
+    "QuestionText": "¿Qué significa RPG en los videojuegos?",
+    "Options": ["Racing Player Game", "Role Playing Game", "Real Physics Game", "Rapid Progression Game"],
+    "CorrectOptionIndex": 1
+  },
+  {
+    "QuestionText": "¿En qué saga de videojuegos aparece el protagonista Geralt de Rivia?",
+    "Options": ["Dragon Age", "The Witcher", "Skyrim", "Dark Souls"],
+    "CorrectOptionIndex": 1
+  },
+  {
+    "QuestionText": "¿Qué empresa creó el videojuego Pac-Man?",
+    "Options": ["Atari", "Nintendo", "Namco", "Sega"],
+    "CorrectOptionIndex": 2
+  },
+  {
+    "QuestionText": "¿Cuál es el juego de cartas digital de Blizzard basado en el universo Warcraft?",
+    "Options": ["Magic Arena", "Hearthstone", "Legends of Runeterra", "Gwent"],
+    "CorrectOptionIndex": 1
+  }
+]
