@@ -4,12 +4,14 @@ public class TriviaController
     private List<Question> _questions;
     private int _currentQuestionIndex;
     private int _score;
+    private int _lives;
     
 
     // propiedades para la UI
     public int Score => _score;
     public int CurrentQuestionIndex => _currentQuestionIndex;
     public int TotalQuestions => _questions.Count;
+    public int Lives => _lives;
     
 
     public TriviaController(List<Question> questions)
@@ -17,13 +19,14 @@ public class TriviaController
         _questions = questions;
         _currentQuestionIndex = 0;
         _score = 0;
+        _lives = 5;
         
     }
 
     // devolver la pregunta actual si el juego no termina
     public Question? GetCurrentQuestion()
     {
-        if (_currentQuestionIndex >= _questions.Count)
+        if (_currentQuestionIndex >= _questions.Count || _lives <= 0)
         {
             return null;
         }
@@ -42,11 +45,12 @@ public class TriviaController
         }
         else
         {
+            _lives--;
             _score -= 5;
 
         }
 
         return isCorrect;
     }
-    public bool IsGameOver => _currentQuestionIndex >= _questions.Count;
+    public bool IsGameOver => _currentQuestionIndex >= _questions.Count || _lives <= 0;
 }

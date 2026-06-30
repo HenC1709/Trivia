@@ -28,7 +28,8 @@ public class ResultController : MonoBehaviour
         // 1 estrella: 80+ pts
         // 2 estrellas: 150+ pts  
         // 3 estrellas: 210+ pts
-        int starsEarned = finalScore >= 210 ? 3 : finalScore >= 150 ? 2 : finalScore >= 80 ? 1 : 0;
+        float percentage = (float)finalScore / (50 * 10);
+       int starsEarned = percentage >= 0.65f ? 3 : percentage >= 0.40f ? 2 : percentage >= 0.20f ? 1 : 0;
         for (int i = 0; i < _stars.Length; i++)
         {
            _stars[i].SetActive(i < starsEarned);
