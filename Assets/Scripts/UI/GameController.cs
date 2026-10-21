@@ -5,6 +5,7 @@ using UnityEngine;
 using UnityEngine.UI;
 using TMPro;
 using UnityEngine.SceneManagement;
+
 public class GameController : MonoBehaviour
 {
     [SerializeField] private TMP_Text _questionText;
@@ -13,7 +14,6 @@ public class GameController : MonoBehaviour
     [SerializeField] private Image[] _hearts;
 
     // [SerializeField] private TMP_Text _livesText;
-
     private TriviaController _trivia;
 
     void Start()
@@ -63,6 +63,9 @@ public class GameController : MonoBehaviour
 
     public void OnOptionClick(int index)
     {
+        Question current = _trivia.GetCurrentQuestion();
+        int correctIndex = current.CorrectOptionIndex;
+        
         bool IsCorrect = _trivia.AnswerCurrentQuestion(index);
 
         if (_trivia.IsGameOver)

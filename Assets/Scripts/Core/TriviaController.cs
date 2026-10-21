@@ -35,8 +35,7 @@ public class TriviaController
 
     // validamos la respuesta, suma puntos y avanzar
     public bool AnswerCurrentQuestion(int answerIndex)
-    {
-
+    {   
         bool isCorrect = _questions[_currentQuestionIndex].IsCorrect(answerIndex);
         if (isCorrect)
         {
@@ -47,6 +46,7 @@ public class TriviaController
         {
             _lives--;
             _score -= 5;
+            _currentQuestionIndex++;
 
         }
 
